@@ -1,12 +1,11 @@
-import './App.css'
+import './styles/App.css'
 
 function App() {
 
-  return (
-    <>
-      Start project
-    </>
-  )
+    return (
+        <>
+        </>
+    )
 }
 
 export default App
