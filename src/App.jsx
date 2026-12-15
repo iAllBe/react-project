@@ -1,6 +1,6 @@
 import './styles/App.css'
-import PostItem from "./components/PostItem.jsx";
 import {useState} from "react";
+import PostList from "./components/PostList.jsx";
 
 function App() {
     const [posts, setPost] = useState([
@@ -11,15 +11,11 @@ function App() {
 
     return (
         <>
-            <h1>Список постов</h1>
             <div className="App">
-                {posts.map(post => (
-                    <PostItem
-                        title={post.title}
-                        body={post.body}
-                        key={post.id}
-                    />
-                ))}
+                <PostList
+                    posts={posts}
+                    title={"Список постов"}
+                />
             </div>
         </>
     )
