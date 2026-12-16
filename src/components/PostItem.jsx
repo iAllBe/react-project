@@ -1,3 +1,5 @@
+import MyButton from "./UI/button/MyButton.jsx";
+
 const PostItem = ({title, body}) => {
     return (
         <>
@@ -7,7 +9,7 @@ const PostItem = ({title, body}) => {
                     <div>{body}</div>
                 </div>
                 <div className="post__btns">
-                    <button>Удалить</button>
+                    <MyButton>Удалить</MyButton>
                 </div>
             </div>
         </>
