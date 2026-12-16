@@ -1,6 +1,8 @@
 import './styles/App.css'
 import {useState} from "react";
 import PostList from "./components/PostList.jsx";
+import MyInput from "./components/UI/input/MyInput.jsx";
+import MyButton from "./components/UI/button/MyButton.jsx";
 
 function App() {
     const [posts, setPosts] = useState([
@@ -18,23 +20,23 @@ function App() {
 
     return (
         <>
-            <form>
-                <input
-                    type={post.title}
-                    placeholder="Заголовок"
-                    onChange={(e) => setPost({...post, title: e.target.value})}
-                />
-                <input
-                    type={post.body}
-                    placeholder="Описание"
-                    onChange={(e) => setPost({...post, body: e.target.value})}
-                />
-                <button
-                    onClick={createPost}
-                >Сохранить
-                </button>
-            </form>
             <div className="App">
+                <form>
+                    <MyInput
+                        type={post.title}
+                        placeholder="Заголовок"
+                        onChange={(e) => setPost({...post, title: e.target.value})}
+                    />
+                    <MyInput
+                        type={post.body}
+                        placeholder="Описание"
+                        onChange={(e) => setPost({...post, body: e.target.value})}
+                    />
+                    <MyButton
+                        onClick={createPost}
+                    >Сохранить
+                    </MyButton>
+                </form>
                 <PostList
                     posts={posts}
                     title={"Список постов"}
